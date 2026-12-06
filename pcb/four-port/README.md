@@ -8,7 +8,7 @@
 
 ## Geometry provenance
 
-The [generator](build_four_port.py) reads the planar triangles from the supplied `Project13.aedtresults/mf_1/GeometryCache/BodyCache` files, removes shared interior triangle edges, and writes the remaining contours as editable filled copper graphics. It does not trace a screenshot or reconstruct the curved apertures from approximate manuscript dimensions. Arc outlines retain the original HFSS cache's faceting; consult the HFSS solid model if analytic curve geometry is needed. The source HFSS thickness-direction excitation sheets and the surrounding air box are not copper and were not converted.
+The [generator](build_four_port.py) reads the planar triangles from the supplied `models/hfss/Project13.aedtresults/mf_1/GeometryCache/BodyCache` files, removes shared interior triangle edges, and writes the remaining contours as editable filled copper graphics. It does not trace a screenshot or reconstruct the curved apertures from approximate manuscript dimensions. Arc outlines retain the original HFSS cache's faceting; consult the HFSS solid model if analytic curve geometry is needed. The source HFSS thickness-direction excitation sheets and the surrounding air box are not copper and were not converted.
 
 The four **1.25 mm** edge strips terminate at these locations in the board drawing, measured right and down from the upper-left corner:
 

@@ -164,7 +164,7 @@ def make_board(src, dest):
 if __name__ == "__main__":
     here = Path(__file__).resolve().parent
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--aedt", type=Path, default=here.parent.parent / "Project13.aedt")
+    parser.add_argument("--aedt", type=Path, default=here.parent.parent / "models/hfss/Project13.aedt")
     parser.add_argument("--output", type=Path, default=here / "single-element.kicad_pcb")
     args = parser.parse_args()
     make_board(args.aedt, args.output)

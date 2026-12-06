@@ -10,7 +10,7 @@ from struct import iter_unpack, unpack_from
 import pcbnew as pcb
 
 HERE = Path(__file__).resolve().parent
-CACHE = HERE.parents[1] / "Project13.aedtresults/mf_1/GeometryCache/BodyCache"
+CACHE = HERE.parents[1] / "models/hfss/Project13.aedtresults/mf_1/GeometryCache/BodyCache"
 OUT = HERE / "four-port-flex.kicad_pcb"
 UNIT = 1_000_000  # KiCad internal units per mm.
 SIDE = 56
