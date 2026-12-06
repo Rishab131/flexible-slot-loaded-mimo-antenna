@@ -1,0 +1,26 @@
+** Drc report for single-element.kicad_pcb **
+** Created on 2026-12-06T15:55:23 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 2 DRC violations **
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.0000 mm)
+    Rule: board setup constraints edge; error
+    @(50.0000 mm, 45.0000 mm): Rectangle on Edge.Cuts
+    @(60.6250 mm, 65.5000 mm): Polygon [<no net>] on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.0000 mm)
+    Rule: board setup constraints edge; error
+    @(50.0000 mm, 45.0000 mm): Rectangle on Edge.Cuts
+    @(70.0000 mm, 69.0000 mm): Polygon [<no net>] on B.Cu
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **
